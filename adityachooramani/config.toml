@@ -1,0 +1,52 @@
+baseURL = "http://adityachooramani.github.io/"
+languageCode = "en-us"
+title = "Aditya Chooramani"
+theme = "hugo-theme-bootstrap"
+disableKinds = ["Taxonomies", "TaxonomiesTerm"]
+
+# Main parameters
+[params]
+  description = "Aditya's Portfolio "
+  navbarBrand = "Aditya Chooramani"
+
+  # Favicon settings
+  [params.favicon]
+    type = "image/webp"
+    [[params.favicon.sizes]]
+      size = "32x32"
+      src  = "images/logo.webp"
+    [[params.favicon.sizes]]
+      size = "16x16"
+      src  = "images/logo.webp"
+
+  # Social links
+  [params.social]
+    github   = "https://github.com/adityachooramani"
+    twitter  = "https://x.com/aa9itya"
+    linkedin = "https://www.linkedin.com/in/aditya-chooramani-336051304"
+    instagram = "https://www.instagram.com/shunya.code/"
+
+[[params.authors]]
+  name = "Aditya Chooramani"
+  layout = "profile"
+  avatar = "images/logo.webp"
+  bio = "Welcome to my personal blog where I share my growth journey."
+
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "Home"
+    url = "/"
+    weight = 1
+
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 2
+
+  [[menu.main]]
+    identifier = "posts"
+    name = "Posts"
+    url = "/posts/"
+    weight = 3

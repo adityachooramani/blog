@@ -1,0 +1,4 @@
+[submodule "adityachooramani/public"]
+	path = adityachooramani/public
+	url = https://github.com/adityachooramani/adityachooramani.github.io
+	branch = main
